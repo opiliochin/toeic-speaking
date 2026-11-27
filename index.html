@@ -57,6 +57,16 @@
   .infobox td { padding: 8px 12px; border-bottom: 1px solid #e3e7ec; vertical-align: top; }
   .infobox td:first-child { white-space: nowrap; width: 1%; font-weight: 600; }
   .infobox .inotes { padding: 8px 12px; font-size: 15px; }
+  .infobox { box-sizing: border-box; overflow-wrap: anywhere; }
+  .infobox td:empty { display: none; }
+  /* 폰처럼 좁은 화면: 표의 칸을 한 줄에 다 넣지 않고 행마다 위아래로 쌓아 화면 밖으로 잘리지 않게 함 */
+  @media (max-width: 600px) {
+    .infobox table, .infobox tbody, .infobox tr, .infobox td { display: block; width: auto; }
+    .infobox tr { border-bottom: 1px solid #e3e7ec; padding: 6px 0; }
+    .infobox td { border-bottom: 0; padding: 2px 12px; }
+    .infobox td:first-child { white-space: normal; width: auto; }
+    .infobox td + td { padding-left: 24px; }
+  }
   .caption { margin-top: 16px; padding: 10px 14px; background: #fff8e1; border: 1px dashed #d4b35c; font-size: 17px; }
   .bottom { flex: none; border-top: 1px solid var(--line); background: #f4f6f9; min-height: 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 8px; gap: 6px; }
   .timer { display: flex; align-items: stretch; border: 2px solid var(--navy); border-radius: 4px; overflow: hidden; }
