@@ -70,10 +70,10 @@ python3 -m http.server 8000     (맥: 터미널에서)
 - Q8–10 진행 중 표가 계속 화면에 보이는지, 타이머 이름표(READING TIME 등)는 공식 자료로 확인하지 못해 이 프로그램의 선택입니다.
 
 ## 내장 문항
-`sets.js`에 자체 제작한 모의고사 **20회분**이 들어 있습니다. 첫 화면 ‘문항 세트’에서 회차를 골라 시험을 봅니다. 회차마다 문제와 사진이 모두 다릅니다.
-사진 문항(Q3–4)은 실제 시험처럼 일상 장소에서 사람이 무언가 하고 있는 실제 사진 40장입니다. 모두 재배포가 허용된 CC BY 2.0 사진이며 Google Open Images 데이터셋에서 가져왔습니다. 출처는 프로그램 첫 화면 아래에도 표시됩니다.
+`sets.js`에 자체 제작한 모의고사 **30회분**이 들어 있습니다. 첫 화면 ‘문항 세트’에서 회차를 골라 시험을 봅니다. 회차마다 문제와 사진이 모두 다릅니다.
+사진 문항(Q3–4)은 실제 시험처럼 일상 장소에서 사람이 무언가 하고 있는 실제 사진 60장입니다. 모두 재배포가 허용된 CC BY 2.0 사진이며 Google Open Images 데이터셋에서 가져왔습니다. 출처는 프로그램 첫 화면 아래에도 표시됩니다.
 
-<details><summary>사진 출처 40개</summary>
+<details><summary>사진 출처 60개</summary>
 
 - “Market Lane Coffee” by Market Lane Coffee — https://www.flickr.com/photos/42769260@N02/4165068409
 - “Scott Raecker visits with Hy-Vee employees” by The Ray Center  - CHARACTER COUNTS! — https://www.flickr.com/photos/theraycenter/8141824718
@@ -115,6 +115,26 @@ python3 -m http.server 8000     (맥: 터미널에서)
 - “IMG_5215” by Limarie Cabrera — https://c2.staticflickr.com/9/8184/8105089051_91b1e7cd9c_o.jpg
 - “strawberry pickers” by Noborder Network — https://farm8.staticflickr.com/3085/2445605454_46a3f59191_o.jpg
 - “Building a Bench” by flattop341 — https://c2.staticflickr.com/4/3269/2692546834_863ecc3efd_o.jpg
+- “Houston Airport - Continental Airlines sign” by Magnus Bråth — https://www.flickr.com/photos/magnusbrath/5446693864
+- “WebObjects session” by Katie Lips — https://www.flickr.com/photos/katielips/2810300279
+- “The roof continues” by Martin Pettitt — https://www.flickr.com/photos/mdpettitt/2587330454
+- “IA Summit Poster Presentation” by Lana_aka_BADGRL — https://www.flickr.com/photos/lanacar/437238655
+- “Molly and Wally and Mr. Johnson..!” by Jeff Sandquist — https://www.flickr.com/photos/jeffsand/2271726269
+- “Untitled” by Tyler Allen , Salford School — https://www.flickr.com/photos/salfordschool/5495606519
+- “Shaping Bread” by Jarkko Laine — https://www.flickr.com/photos/jarkkolaine/9410377164
+- “ATP Tour Doha 2015” by Daniel Thornton — https://www.flickr.com/photos/danielthornton/16107548207
+- “Two Oceans Marathon 2010 2” by flowcomm — https://www.flickr.com/photos/flowcomm/4501611547
+- “;cooking class” by Emanuele Spies — https://www.flickr.com/photos/eumanuxa/5018513409
+- “the potter” by ieshraq — https://www.flickr.com/photos/ieshraq/4221707530
+- “Collaborating on Research” by National Eye Institute — https://www.flickr.com/photos/nationaleyeinstitute/9955278615
+- “Malmö University PCST-10” by per egevad — https://www.flickr.com/photos/egevad/2611989149
+- “New York Taxis” by Vince Smith — https://www.flickr.com/photos/vsmithuk/3142936004
+- “Lassú tűzön:a barbecue királyai” by Lwp Kommunikáció — https://www.flickr.com/photos/lwpkommunikacio/15136947233
+- “Fishing off Bronte Beach” by Brian Giesen — https://www.flickr.com/photos/briangiesen/4310925030
+- “IT Staff Picking Carrots” by Sarvodaya Shramadana Movement — https://www.flickr.com/photos/sarvodaya/6428965
+- “The Spice King” by nfo — https://www.flickr.com/photos/nfo/415751487
+- “Grandpa and Kyleigh toolin' around” by b r e n t — https://www.flickr.com/photos/bmh4you/3575431865
+- “PE Center Employee Sneak Peek 20” by COD Newsroom — https://www.flickr.com/photos/codnewsroom/11983739904
 
 </details>
 
@@ -163,7 +183,7 @@ python3 -m http.server 8000     (맥: 터미널에서)
   - **결과**: 무엇이 얼마나 부족했는지(예: 현재진행형 0회, 빠진 표 정보)
   - **왜 중요한가**: 이 항목이 ETS의 어떤 평가 항목과 연결되는지
   - **잘한 점**(✓일 때) 또는 **고치는 법 + 연습법**(△·✗일 때)
-- 기본 20회분에는 Q5–7 **답변 예시**와 Q8–10 **모범 답안**(표의 정보로 만든 답)이 들어 있습니다. 직접 불러온 문항 세트에서는 나오지 않습니다.
+- 기본 30회분에는 Q5–7 **답변 예시**와 Q8–10 **모범 답안**(표의 정보로 만든 답)이 들어 있습니다. 직접 불러온 문항 세트에서는 나오지 않습니다.
 - 답변 틀(템플릿)
 - 해설 중 ETS 정의를 인용한 부분(평가 항목, 억양·강세와 전달의 정의)은 공식 자료 기준이고, 예시 답안·고치는 법·연습법은 제가 만든 것입니다.
 

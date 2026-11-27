@@ -896,6 +896,448 @@
         ]
       },
       q11: { text: 'Which is more important for success at work: good communication skills or strong technical knowledge? Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-21',
+      title: '자체 제작 모의고사 21회',
+      q1: { text: 'Good morning, passengers. Welcome to Pinewood International Airport. Flight 207 to Vancouver is now boarding at Gate 14. Passengers traveling with small children or needing extra time may board first. Please have your boarding pass and passport ready for the gate agent. We remind you that each passenger may bring one carry-on bag and one personal item. Thank you, and have a pleasant flight.' },
+      q2: { text: 'Are you tired of waiting in long lines at the bank? With the new Summit Bank mobile app, you can check your balance, pay your bills, and send money to friends in just a few seconds. The app is free, safe, and easy to use. Download it today, and receive a special gift card when you make your first payment. Summit Bank, banking made simple.' },
+      q3: { image: P.airportterminal },
+      q4: { image: P.classroom },
+      q5_7: {
+        starters: ["I read or watch the news every day, and I usually read it on my phone in the morning.", "I usually get the news from a news app, because it is fast and I can read it anywhere.", "I think young people should read the news every day, because it helps them understand society and talk with other people."],
+        context: 'Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about the news.',
+        questions: [
+          'How often do you read or watch the news, and when do you usually do it?',
+          'Where do you usually get the news: from television, newspapers, or the Internet? Why?',
+          'Do you think it is important for young people to follow the news every day? Why or why not?'
+        ]
+      },
+      q8_10: {
+        models: ["The training day will be held on Friday, March 21, at the Greenline Training Center, and it starts at 8:30 a.m. with registration.", "Actually, you don't need to bring lunch. Lunch is provided in the staff cafeteria from 12:00 to 1:00 p.m.", "There are two afternoon sessions. First, from 1:00 to 2:30 p.m., Paul Grant will lead a session on handling customer complaints. Second, from 2:45 to 4:00 p.m., Linda Cho will lead a session on the new ticketing system."],
+        info: {
+          title: 'Greenline Railways — Staff Training Day',
+          subtitle: 'Friday, March 21  |  Greenline Training Center',
+          rows: [
+            ['8:30 – 9:00 A.M.', 'Registration & Coffee', ''],
+            ['9:00 – 10:30 A.M.', 'Safety Rules for Station Staff', 'Mark Davis'],
+            ['10:45 A.M. – 12:00 P.M.', 'First Aid Practice', 'Dr. Helen Park'],
+            ['12:00 – 1:00 P.M.', 'Lunch (provided, staff cafeteria)', ''],
+            ['1:00 – 2:30 P.M.', 'Handling Customer Complaints', 'Paul Grant'],
+            ['2:45 – 4:00 P.M.', 'Using the New Ticketing System', 'Linda Cho']
+          ],
+          notes: ['Please wear your staff uniform and bring your ID card.']
+        },
+        keys: [
+          [['march twenty first', 'march 21', 'twenty first', '21st', 'friday'], ['training center', 'greenline'], ['eight thirty', '8 30']],
+          [['provided', 'don\'t need', 'do not need', 'not', 'actually'], ['cafeteria', 'twelve', '12']],
+          [['customer complaints', 'complaints'], ['paul'], ['ticketing'], ['linda']]
+        ],
+        intro: 'Hi, this is Amy from the ticket office. I\'m going to attend the staff training day, but I don\'t have the schedule with me. Could you answer a few questions?',
+        questions: [
+          'When and where is the training day, and what time does it start?',
+          'I heard that I need to bring my own lunch. Is that right?',
+          'Could you tell me about the sessions in the afternoon?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "People should spend less time on their smartphones." Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-22',
+      title: '자체 제작 모의고사 22회',
+      q1: { text: 'Thank you for calling Bluewater Dental Clinic. Our office is currently closed. Our regular hours are from nine to six, Monday through Friday, and from nine to one on Saturday. If you would like to make, change, or cancel an appointment, please leave your name, phone number, and a short message after the tone. If you have a dental emergency, please call our emergency line. We will return your call as soon as possible.' },
+      q2: { text: 'In local news, the city of Fairview will open its new public swimming pool this Saturday. The indoor pool, located next to Fairview High School, has six lanes, a children\'s area, and a large hot tub. Swimming lessons for adults and children will begin next month. Residents can sign up online or at the front desk. For the first week, entry will be free for all city residents.' },
+      q3: { image: P.roofer },
+      q4: { image: P.presentation },
+      q5_7: {
+        starters: ["Yes, I have a dog, and I have had it for about five years.", "I think a dog is the best pet for families, because dogs are friendly and they like to play with children.", "I think having a pet is good for people who live alone, because a pet can be a good friend and it makes people feel less lonely. Also, taking care of a pet makes them more responsible."],
+        context: 'Imagine that a British marketing firm is doing research in your country. You have agreed to participate in a telephone interview about pets.',
+        questions: [
+          'Do you have a pet now, or have you had one in the past?',
+          'What kind of pet do you think is best for a family with young children? Why?',
+          'Do you think having a pet is a good idea for people who live alone? Why or why not?'
+        ]
+      },
+      q8_10: {
+        models: ["The lecture series takes place in the Main Hall of the City Art Museum, and each lecture starts at 7 p.m.", "Actually, you don't need to buy a ticket. All lectures are free, but you need to register online because seats are limited.", "There are two lectures in July. First, on July 10, Professor Anna Berg will talk about modern Korean painting. Second, on July 24, photographer James Hill will talk about photographing city streets."],
+        info: {
+          title: 'City Art Museum — Summer Lecture Series',
+          subtitle: 'Main Hall  |  All lectures begin at 7:00 P.M.',
+          rows: [
+            ['June 12', 'The History of Museum Design', 'Dr. Carl Mason'],
+            ['June 26', 'Painting with Light: Impressionism', 'Prof. Rita Lopez'],
+            ['July 10', 'Modern Korean Painting', 'Prof. Anna Berg'],
+            ['July 24', 'Photographing City Streets', 'James Hill, photographer'],
+            ['August 7', 'Art and Technology', 'Dr. Kevin Tran']
+          ],
+          notes: ['All lectures are free. Online registration is required (seats are limited).']
+        },
+        keys: [
+          [['main hall'], ['seven', '7']],
+          [['free', 'no ticket', 'don\'t need', 'actually', 'not'], ['register', 'registration', 'online']],
+          [['korean'], ['anna', 'berg'], ['photograph', 'streets'], ['james', 'hill']]
+        ],
+        intro: 'Hello, I saw a poster about the museum\'s summer lecture series, and I\'d like some more information.',
+        questions: [
+          'Where are the lectures held, and what time do they begin?',
+          'I have to buy a ticket for each lecture, right?',
+          'I\'m only free in July. Could you tell me about the lectures in July?'
+        ]
+      },
+      q11: { text: 'Some people think that it is better to live close to their workplace, even if the rent is expensive. Others think that it is better to live far away and pay less rent. Which do you prefer, and why? Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-23',
+      title: '자체 제작 모의고사 23회',
+      q1: { text: 'Welcome to tonight\'s awards dinner. It is my pleasure to introduce our guest speaker, Dr. Maria Santos. Dr. Santos is a scientist, an author, and a popular teacher at Westbrook University. Her latest book, about clean energy, has been read by students, business leaders, and government officials around the world. Tonight, she will share her ideas about the future of our cities. Please join me in welcoming Dr. Santos.' },
+      q2: { text: 'Attention, all visitors. The Riverside Zoo will be closing in fifteen minutes. Please make your way to the main gate near the gift shop. The gift shop will remain open for thirty minutes after closing time. If you have lost a child, a bag, or any other item, please visit the information center next to the main gate. Thank you for visiting, and we hope to see you again soon.' },
+      q3: { image: P.dogwalk },
+      q4: { image: P.kayakbeach },
+      q5_7: {
+        starters: ["I usually buy new clothes about once a month, and I usually go to a shopping mall near my house.", "When I buy clothes, the most important thing is the price, because I want to save money.", "I prefer to buy clothes in a store, because I can try them on and check the size and color before I buy them."],
+        context: 'Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about buying clothes.',
+        questions: [
+          'How often do you buy new clothes, and where do you usually buy them?',
+          'When you buy clothes, what is most important to you: the price, the quality, or the style?',
+          'Do you prefer to buy clothes online or in a store? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["You will leave Seoul on Monday, November 3, on Korean Air flight 5 at 10:20 a.m., and you will arrive in Tokyo at 12:40 p.m.", "Actually, the dinner with Mr. Sato is on Tuesday, not Wednesday. It is at 7 p.m. at the Hotel Garden Restaurant.", "On Wednesday, you have two things. First, at 9:30 a.m., you will visit the Tanaka Electronics factory. After that, at 3 p.m., you will take Korean Air flight 6 back to Seoul."],
+        info: {
+          title: 'Business Trip Itinerary — Tokyo',
+          subtitle: 'Laura Kim, Overseas Sales Team',
+          rows: [
+            ['Mon, Nov 3', '10:20 A.M. Depart Seoul, Korean Air flight 5 (arrive Tokyo 12:40 P.M.)'],
+            ['Mon, Nov 3', '3:00 P.M. Sales meeting — Tanaka Electronics head office'],
+            ['Tue, Nov 4', '10:00 A.M. Product presentation — Tokyo Trade Center'],
+            ['Tue, Nov 4', '7:00 P.M. Dinner with Mr. Sato — Hotel Garden Restaurant'],
+            ['Wed, Nov 5', '9:30 A.M. Factory visit — Tanaka Electronics'],
+            ['Wed, Nov 5', '3:00 P.M. Depart Tokyo, Korean Air flight 6']
+          ],
+          notes: ['Hotel: Sakura Hotel, Shinjuku (2 nights)']
+        },
+        keys: [
+          [['ten twenty', '10 20'], ['twelve forty', '12 40']],
+          [['tuesday'], ['seven', '7'], ['garden']],
+          [['factory'], ['nine thirty', '9 30'], ['flight six', 'flight 6', 'three', '3']]
+        ],
+        intro: 'Hi, this is Laura Kim. I\'m going on a business trip to Tokyo next week, and I\'d like to check some details of my schedule.',
+        questions: [
+          'What time does my flight leave on Monday, and when does it arrive in Tokyo?',
+          'My dinner with Mr. Sato is on Wednesday evening, right?',
+          'Could you tell me what I\'ll be doing on Wednesday?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "Teachers should give students less homework." Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-24',
+      title: '자체 제작 모의고사 24회',
+      q1: { text: 'Hello, everyone, and thank you for joining today\'s team meeting. Before we begin, I have a few quick updates. First, our new office printer has arrived, and it is ready to use. Second, the parking lot will be closed on Thursday for cleaning. Finally, please remember to submit your monthly reports by Friday afternoon. Now, let\'s move on to the main topic of today\'s meeting, our plans for the summer sale.' },
+      q2: { text: 'Do you want to cook healthy meals at home but don\'t have much time? Fresh Box delivers fresh vegetables, meat, and easy recipes right to your door. Every box has everything you need to make three delicious dinners in under thirty minutes. You can choose your meals online, skip a week, or cancel at any time. Order your first box today, and get fifty percent off.' },
+      q3: { image: P.baker },
+      q4: { image: P.tennis },
+      q5_7: {
+        starters: ["I usually take a vacation about twice a year, and I usually go with my family.", "On my last vacation, I went to Jeju Island and I stayed there for four days.", "I prefer to relax at a beach on vacation, because my job is very busy and I want to rest. I can read a book and enjoy the sea, and I come back with more energy."],
+        context: 'Imagine that a travel company is doing research in your country. You have agreed to participate in a telephone interview about vacations.',
+        questions: [
+          'How often do you take a vacation, and who do you usually go with?',
+          'Where did you go on your last vacation, and how long did you stay?',
+          'Do you prefer to relax on vacation, or do you prefer to visit many places? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["The fitness center opens at 6 a.m. on weekdays and 8 a.m. on weekends, and it closes at 10 p.m. every day.", "Actually, Power Yoga on Saturday is not free. Group classes are free for members, but Power Yoga is a special class, so it costs 10 dollars.", "There are two evening classes. First, Indoor Cycling with Jake is on Monday and Wednesday at 7 p.m. Second, Zumba Dance with Maria is on Tuesday and Thursday at 7:30 p.m."],
+        info: {
+          title: 'Maple Fitness Center — Group Class Schedule',
+          subtitle: 'Hours: Weekdays 6:00 A.M. – 10:00 P.M.  |  Weekends 8:00 A.M. – 10:00 P.M.',
+          rows: [
+            ['Mon & Wed, 7:00 A.M.', 'Morning Stretch', 'Instructor: Emily'],
+            ['Mon & Wed, 7:00 P.M.', 'Indoor Cycling', 'Instructor: Jake'],
+            ['Tue & Thu, 12:00 P.M.', 'Lunchtime Pilates', 'Instructor: Sophie'],
+            ['Tue & Thu, 7:30 P.M.', 'Zumba Dance', 'Instructor: Maria'],
+            ['Sat, 10:00 A.M.', 'Power Yoga (special class, $10)', 'Instructor: Ken']
+          ],
+          notes: ['Group classes are free for members, except special classes.']
+        },
+        keys: [
+          [['six', '6'], ['eight', '8'], ['ten', '10']],
+          [['not free', 'ten dollars', '10 dollars', 'actually', 'not'], ['special']],
+          [['cycling'], ['jake'], ['zumba'], ['maria']]
+        ],
+        intro: 'Hi, I just joined Maple Fitness Center, and I\'d like to ask about the group classes.',
+        questions: [
+          'What are the center\'s opening hours?',
+          'I heard that all classes, including Power Yoga on Saturday, are free for members. Is that right?',
+          'I work during the day. Could you tell me about the classes in the evening?'
+        ]
+      },
+      q11: { text: 'Some people think that it is better to have a few close friends. Others think that it is better to have many friends. Which do you agree with, and why? Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-25',
+      title: '자체 제작 모의고사 25회',
+      q1: { text: 'Welcome to the Oak Hill Farmers Market, open every Sunday from eight in the morning until two in the afternoon. Here you can find fresh fruit, vegetables, cheese, and bread from local farms. This week, we are also offering free cooking demonstrations at the center tent. Parking is available behind the community center, and the market is just a short walk from the bus stop. We hope you enjoy your visit.' },
+      q2: { text: 'Here is your weekend weather report. Saturday will start out cloudy and cool, with a chance of light rain in the morning. In the afternoon, the clouds will clear, and temperatures will rise to around twenty degrees. Sunday will be sunny, warm, and dry, so it will be a great day for outdoor activities. However, strong winds are expected near the coast, so please be careful if you plan to go boating.' },
+      q3: { image: P.runners },
+      q4: { image: P.kitchenstaff },
+      q5_7: {
+        starters: ["I go to a park near my house about three times a week, usually in the evening.", "I usually take a walk or go jogging there, because it is a good way to relax after work.", "I think my city needs more parks, because there are too many buildings and not many green spaces. More parks would help people exercise and the air would be cleaner."],
+        context: 'Imagine that a local newspaper is doing research in your city. You have agreed to participate in a telephone interview about parks in your area.',
+        questions: [
+          'How often do you go to a park in your area, and when do you usually go?',
+          'What do you usually do when you visit a park?',
+          'Do you think your city needs more parks? Why or why not?'
+        ]
+      },
+      q8_10: {
+        models: ["The first viewing is on Saturday, May 10, at 10 a.m. It is a two-bedroom apartment at 25 River Road.", "Actually, the Lake Street apartment does not allow pets. If you have a pet, the Green Avenue apartment allows small pets.", "There are two apartments that cost less than 1,000 dollars a month. First, the one-bedroom apartment at 12 Lake Street is 850 dollars, and the viewing is at 11:30 a.m. Second, the studio at 7 Hill Street is 700 dollars, and the viewing is at 3 p.m."],
+        info: {
+          title: 'Eastside Real Estate — Apartment Viewing Schedule',
+          subtitle: 'Saturday, May 10  |  Agent: Daniel Moore',
+          rows: [
+            ['10:00 A.M.', '25 River Road — 2 bedrooms', '$1,400 / month (no pets)'],
+            ['11:30 A.M.', '12 Lake Street — 1 bedroom', '$850 / month (no pets)'],
+            ['1:30 P.M.', '40 Green Avenue — 2 bedrooms', '$1,250 / month (small pets OK)'],
+            ['3:00 P.M.', '7 Hill Street — studio', '$700 / month (no pets)']
+          ],
+          notes: ['Please meet the agent in front of each building 5 minutes early.']
+        },
+        keys: [
+          [['ten', '10'], ['river road', 'river'], ['two bedroom', 'two bedrooms', '2 bedroom']],
+          [['no pets', 'not allow', 'doesn\'t allow', 'does not', 'actually', 'not'], ['green avenue', 'green']],
+          [['lake street', 'lake'], ['eight hundred fifty', '850'], ['hill street', 'hill'], ['seven hundred', '700']]
+        ],
+        intro: 'Hi, this is Chris. I\'m looking for an apartment, and I\'m going to see some apartments with your agent on Saturday. I have a few questions.',
+        questions: [
+          'What time is the first viewing, and what kind of apartment is it?',
+          'I have a small dog. The apartment on Lake Street allows pets, right?',
+          'I don\'t want to pay more than one thousand dollars a month. Could you tell me about the apartments that cost less than that?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "Companies should give employees a free lunch every day." Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-26',
+      title: '자체 제작 모의고사 26회',
+      q1: { text: 'Thank you for shopping at Home Plus Furniture. We would like to remind customers that our annual spring sale ends this Sunday. All sofas, tables, and office chairs are now thirty percent off. Free delivery is available for orders over five hundred dollars. If you need help choosing the right furniture for your home, please ask any of our sales staff. They will be glad to help you.' },
+      q2: { text: 'Good afternoon, and welcome to the opening of the new Harbor City Library. This modern building has more than one hundred thousand books, a quiet study area, and a special reading room for children. Visitors can also use free computers, printers, and wireless Internet. To celebrate our opening, we are holding a free concert in the lobby this evening. Thank you all for coming.' },
+      q3: { image: P.potter },
+      q4: { image: P.doctors },
+      q5_7: {
+        starters: ["I usually eat breakfast at home at about seven in the morning.", "I usually have toast and coffee for breakfast, because it is quick and easy to make.", "I think eating breakfast is very important, because it gives me energy for the morning. When I skip breakfast, I feel tired and I can't focus on my work."],
+        context: 'Imagine that a US marketing firm is doing research in your country. You have agreed to participate in a telephone interview about breakfast.',
+        questions: [
+          'Where do you usually eat breakfast, and what time do you eat it?',
+          'What do you usually have for breakfast? Why?',
+          'Do you think eating breakfast every day is important? Why or why not?'
+        ]
+      },
+      q8_10: {
+        models: ["The board meeting will be held on Thursday, April 17, in the Pioneer Bank head office, Room 1201, and it starts at 9 a.m.", "Actually, the budget report is not at the end of the meeting. Ms. Laura White will present it at 9:15 a.m., right after the opening remarks.", "There are two items after the break. First, at 11 a.m., Mr. Tom Baker will talk about plans for new branches. Second, at 11:45 a.m., Ms. Grace Lee will talk about a new online banking service."],
+        info: {
+          title: 'Pioneer Bank — Board Meeting Agenda',
+          subtitle: 'Thursday, April 17  |  Head Office, Room 1201',
+          rows: [
+            ['9:00 A.M.', 'Opening Remarks', 'CEO Richard Hall'],
+            ['9:15 A.M.', 'Annual Budget Report', 'Laura White, Finance Director'],
+            ['10:00 A.M.', 'Customer Survey Results', 'Kevin Cho, Marketing'],
+            ['10:45 A.M.', 'Coffee Break', ''],
+            ['11:00 A.M.', 'Plans for New Branches', 'Tom Baker, Operations'],
+            ['11:45 A.M.', 'New Online Banking Service', 'Grace Lee, IT Department']
+          ],
+          notes: ['Lunch will be served in Room 1205 at 12:30 P.M.']
+        },
+        keys: [
+          [['room twelve oh one', 'twelve oh one', '1201', 'head office'], ['nine', '9']],
+          [['nine fifteen', '9 15', 'actually', 'not'], ['laura', 'white']],
+          [['new branches', 'branches'], ['tom', 'baker'], ['online banking', 'online'], ['grace']]
+        ],
+        intro: 'Hello, this is Mr. Collins. I\'m on the board of directors, and I\'d like to check the agenda for next week\'s meeting.',
+        questions: [
+          'Where will the meeting be held, and what time does it start?',
+          'I heard that the budget report will be presented at the end of the meeting. Is that correct?',
+          'I might arrive a little late. Could you tell me about the items after the coffee break?'
+        ]
+      },
+      q11: { text: 'Some people think that it is better to learn a foreign language when you are a child. Others think that adults can learn a foreign language just as well. Which do you agree with, and why? Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-27',
+      title: '자체 제작 모의고사 27회',
+      q1: { text: 'Attention, passengers. Due to heavy snow, the ten fifteen express train to Riverside has been delayed by about forty minutes. We are sorry for the inconvenience. Passengers who need to arrive earlier may take the local train, which will leave from Platform Three in five minutes. Hot drinks are available at the station café, and the waiting room on the second floor is open. Thank you for your patience.' },
+      q2: { text: 'Have you visited the new Sunset Mall yet? With more than two hundred shops, a large food court, and a ten-screen movie theater, Sunset Mall has something for everyone. This weekend only, the first one hundred visitors each day will receive a free shopping bag. Free parking is available, and buses run from the city center every fifteen minutes. Come and see us at Sunset Mall.' },
+      q3: { image: P.postersession },
+      q4: { image: P.taxis },
+      q5_7: {
+        starters: ["I watch sports events about once a week, and I usually watch soccer games on TV.", "The last sports event I watched was a baseball game, and I watched it at the stadium with my friends.", "I prefer to watch sports at a stadium, because the atmosphere is exciting and I can cheer with many people. Also, it is a good way to spend time with friends."],
+        context: 'Imagine that a sports magazine is doing research in your country. You have agreed to participate in a telephone interview about watching sports.',
+        questions: [
+          'How often do you watch sports events, and what sport do you usually watch?',
+          'When was the last time you watched a sports event, and where did you watch it?',
+          'Do you prefer to watch sports at home or at a stadium? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["Volunteer Day is on Saturday, June 14, from 9 a.m. to 3 p.m., and volunteers meet at the Harborside Community Center.", "Actually, you don't need to bring gloves and tools. They will be provided, but you should bring a water bottle and wear comfortable shoes.", "There are two activities in the afternoon. First, from 1 to 2 p.m., there is tree planting at Bay Park. Second, from 2 to 3 p.m., volunteers will help paint the playground at Sunny Hill Elementary School."],
+        info: {
+          title: 'Harborside Community Center — Volunteer Day',
+          subtitle: 'Saturday, June 14  |  9:00 A.M. – 3:00 P.M.  |  Meeting point: Community Center',
+          rows: [
+            ['9:00 – 9:30 A.M.', 'Welcome & Team Assignments', 'Community Center'],
+            ['9:30 A.M. – 12:00 P.M.', 'Beach Clean-up', 'Harborside Beach'],
+            ['12:00 – 1:00 P.M.', 'Lunch (sandwiches provided)', 'Community Center'],
+            ['1:00 – 2:00 P.M.', 'Tree Planting', 'Bay Park'],
+            ['2:00 – 3:00 P.M.', 'Painting the Playground', 'Sunny Hill Elementary School']
+          ],
+          notes: ['Gloves and tools will be provided. Please bring a water bottle and wear comfortable shoes.']
+        },
+        keys: [
+          [['june fourteen', 'june 14', 'fourteenth', 'saturday'], ['nine', '9'], ['community center']],
+          [['provided', 'don\'t need', 'do not need', 'actually', 'not'], ['water']],
+          [['tree'], ['bay park'], ['paint', 'painting'], ['playground', 'sunny hill']]
+        ],
+        intro: 'Hi, this is Jenny. I signed up for Volunteer Day, and I have a few questions about it.',
+        questions: [
+          'When is Volunteer Day, and where should volunteers meet?',
+          'I need to bring my own gloves and tools, right?',
+          'I can only join in the afternoon. Could you tell me about the afternoon activities?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "It is better to buy a house than to rent one." Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-28',
+      title: '자체 제작 모의고사 28회',
+      q1: { text: 'Hi, this is Ryan from Quick Fix Computer Service. I\'m calling about the laptop you brought in on Monday. We checked the computer and found that the battery and the keyboard need to be replaced. The total cost will be about one hundred and twenty dollars, and the repair will take two or three days. Please call us back to let us know if you would like us to go ahead. Thank you.' },
+      q2: { text: 'Welcome to the Maple Valley Science Museum. On the first floor, you can learn about the history of flight and see real airplanes from the past. On the second floor, our space exhibit lets you walk through a model of a space station. Don\'t miss our planet show, which begins every hour in the theater. Photos are allowed, but please do not touch the displays. Enjoy your visit.' },
+      q3: { image: P.outdoorgrill },
+      q4: { image: P.seafishing },
+      q5_7: {
+        starters: ["I visit a museum about two or three times a year, and the last time was about two months ago.", "I usually go to museums with my family, because we enjoy talking about what we see.", "I think a guided tour would be most helpful, because a guide can explain the history and interesting stories. It helps me understand the exhibits better."],
+        context: 'Imagine that a Canadian marketing firm is doing research in your country. You have agreed to participate in a telephone interview about museums.',
+        questions: [
+          'How often do you visit museums, and when was the last time you went to one?',
+          'Who do you usually go to museums with? Why?',
+          'Which of the following would make a museum visit more enjoyable for you: a guided tour, an audio guide, or a mobile app? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["Your appointment with Dr. Kim is on Wednesday, October 8, at 10:30 a.m., and it is a regular checkup and cleaning.", "Actually, your appointment is not with Dr. Lee. It is with Dr. Kim. Dr. Lee is not working on Wednesday.", "There are two times available on Friday afternoon. First, there is an appointment at 1:30 p.m. with Dr. Lee. Second, there is an appointment at 4 p.m. with Dr. Kim."],
+        info: {
+          title: 'Oak Street Dental Clinic — Appointment Schedule',
+          subtitle: 'Week of October 6',
+          rows: [
+            ['Wed, Oct 8, 10:30 A.M.', 'Jessica Turner — checkup & cleaning', 'Dr. Kim'],
+            ['Wed, Oct 8, 2:00 P.M.', 'Brian Hall — tooth filling', 'Dr. Kim'],
+            ['Thu, Oct 9, 9:00 A.M.', 'Open', 'Dr. Lee'],
+            ['Fri, Oct 10, 1:30 P.M.', 'Open', 'Dr. Lee'],
+            ['Fri, Oct 10, 4:00 P.M.', 'Open', 'Dr. Kim']
+          ],
+          notes: ['Dr. Lee does not work on Wednesdays.']
+        },
+        keys: [
+          [['wednesday', 'october eighth', 'october 8'], ['ten thirty', '10 30'], ['checkup', 'check up', 'cleaning']],
+          [['dr kim', 'doctor kim', 'kim', 'actually', 'not'], ['lee']],
+          [['one thirty', '1 30'], ['lee'], ['four', '4'], ['kim']]
+        ],
+        intro: 'Hello, this is Jessica Turner. I have an appointment at your clinic next week, but I forgot some of the details.',
+        questions: [
+          'When is my appointment, and what is it for?',
+          'My appointment is with Dr. Lee, right?',
+          'My friend also needs an appointment, but only on Friday afternoon. Could you tell me which times are available then?'
+        ]
+      },
+      q11: { text: 'Some people think that companies should hire employees who have a lot of different skills. Others think that companies should hire employees who are experts in one area. Which do you agree with, and why? Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-29',
+      title: '자체 제작 모의고사 29회',
+      q1: { text: 'Good evening, and welcome to Business Today. Tonight, we will look at how small companies are using social media to find new customers. Our first guest is Sarah Lin, the owner of a popular bakery in Brookside. She will explain how short videos, photos, and online reviews helped her business grow quickly. After that, we will talk with two experts about the best ways to build a strong online brand.' },
+      q2: { text: 'Attention, Brightway employees. The elevators on the east side of the building will be closed for repairs from Monday to Wednesday next week. During this time, please use the elevators on the west side or the stairs. Deliveries should be sent to the loading area at the back of the building. We are sorry for any trouble this may cause, and we thank you for your understanding.' },
+      q3: { image: P.fieldwork },
+      q4: { image: P.spiceshop },
+      q5_7: {
+        starters: ["I use a laptop or a tablet every day, and I mainly use it for work and watching videos.", "The last electronic device I bought was a smartwatch, and I bought it about six months ago.", "When I buy an electronic device, I think battery life is the most important, because I use it all day and I don't want to charge it often."],
+        context: 'Imagine that a technology company is doing research in your country. You have agreed to participate in a telephone interview about electronic devices.',
+        questions: [
+          'How often do you use a laptop or a tablet, and what do you mainly use it for?',
+          'What was the last electronic device you bought, and when did you buy it?',
+          'When you buy a new electronic device, what is most important to you: the price, the design, or the battery life? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["The second day of the summit is on Thursday, September 18, at the Pacific Convention Center, and the first session starts at 9:30 a.m.", "Actually, the workshop on online security has been cancelled. Instead, you can join the session on cloud computing at the same time.", "There are two sessions about artificial intelligence. First, at 9:30 a.m., Dr. Alan Wu will give a keynote speech on AI in daily life. Second, at 2 p.m., Maria Gomez will lead a workshop on using AI in customer service."],
+        info: {
+          title: 'Global Tech Summit — Day 2 Program',
+          subtitle: 'Thursday, September 18  |  Pacific Convention Center',
+          rows: [
+            ['9:30 A.M.', 'Keynote: AI in Daily Life', 'Dr. Alan Wu, Hall A'],
+            ['11:00 A.M.', 'Workshop: Online Security (cancelled)', 'Brian Scott, Room 3'],
+            ['11:00 A.M.', 'Session: Cloud Computing for Small Business', 'Nina Patel, Room 5'],
+            ['12:30 P.M.', 'Lunch', 'Main Lobby'],
+            ['2:00 P.M.', 'Workshop: Using AI in Customer Service', 'Maria Gomez, Room 3'],
+            ['4:00 P.M.', 'Panel Discussion: The Future of Mobile Apps', 'Hall A']
+          ],
+          notes: ['Please show your name badge at the entrance of each room.']
+        },
+        keys: [
+          [['pacific', 'convention center'], ['nine thirty', '9 30']],
+          [['cancelled', 'canceled', 'actually', 'not'], ['cloud']],
+          [['alan', 'wu'], ['daily life', 'keynote'], ['maria', 'gomez'], ['customer service']]
+        ],
+        intro: 'Hi, this is Steve. I\'m attending the Global Tech Summit, and I have some questions about the program for the second day.',
+        questions: [
+          'Where is the second day of the summit held, and what time does the first session start?',
+          'I\'m planning to go to the workshop on online security at eleven. That\'s still happening, right?',
+          'I\'m very interested in artificial intelligence. Could you tell me about the sessions on that topic?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "Online classes are as effective as classes in a classroom." Use specific reasons and examples to support your opinion.' }
+    },
+    {
+      id: 'builtin-30',
+      title: '자체 제작 모의고사 30회',
+      q1: { text: 'Hello, and welcome to the Green Leaf Hotel. Breakfast is served in the dining room on the first floor from six thirty to ten every morning. Our fitness center, swimming pool, and business center are open twenty-four hours a day for all guests. If you would like to book a taxi, a city tour, or a table at a nearby restaurant, please visit the front desk. Enjoy your stay with us.' },
+      q2: { text: 'Is your garden ready for summer? At Green Thumb Garden Center, you will find everything you need, from flowers and young trees to tools, soil, and outdoor furniture. Our friendly staff can give you advice on what to plant and how to care for it. This month, all flower seeds are buy one, get one free. Visit Green Thumb today, and make your garden beautiful.' },
+      q3: { image: P.ridingmower },
+      q4: { image: P.gym },
+      q5_7: {
+        starters: ["I am studying English now, and I have been studying it for about ten years.", "I usually study by watching English videos and practicing speaking with an app, because it is fun and convenient.", "I think speaking is the most difficult part of learning a language, because I don't have many chances to talk with native speakers. Also, I get nervous when I speak."],
+        context: 'Imagine that a language school is doing research in your country. You have agreed to participate in a telephone interview about learning foreign languages.',
+        questions: [
+          'What foreign language are you studying now, or have you studied in the past, and for how long?',
+          'How do you usually study a foreign language? Why?',
+          'What do you think is the most difficult part of learning a foreign language? Why?'
+        ]
+      },
+      q8_10: {
+        models: ["The weekend courses start on Saturday, January 10, and they run for eight weeks.", "Actually, the Business English course is not on Sunday. It is on Saturday from 10 a.m. to 12 p.m., and the teacher is Mr. David Clark.", "There are two courses on Sunday. First, Beginner Chinese is from 10 a.m. to 12 p.m., and it costs 240 dollars. Second, Spanish Conversation is from 1 to 3 p.m., and it costs 260 dollars."],
+        info: {
+          title: 'Sunny Hills Language Institute — Weekend Courses',
+          subtitle: 'Winter Term  |  January 10 – March 1 (8 weeks)',
+          rows: [
+            ['Sat, 10:00 A.M. – 12:00 P.M.', 'Business English', 'David Clark  |  $280'],
+            ['Sat, 1:00 – 3:00 P.M.', 'Japanese for Travelers', 'Yuki Mori  |  $240'],
+            ['Sun, 10:00 A.M. – 12:00 P.M.', 'Beginner Chinese', 'Li Wei  |  $240'],
+            ['Sun, 1:00 – 3:00 P.M.', 'Spanish Conversation', 'Carmen Ruiz  |  $260']
+          ],
+          notes: ['A 10% discount is available for students who sign up for two courses.']
+        },
+        keys: [
+          [['january tenth', 'january 10', 'saturday'], ['eight weeks', '8 weeks']],
+          [['saturday', 'actually', 'not'], ['david', 'clark'], ['ten', '10']],
+          [['chinese'], ['two hundred forty', '240'], ['spanish'], ['two hundred sixty', '260']]
+        ],
+        intro: 'Hello, my name is Olivia. I\'m interested in taking a weekend course at your institute, and I\'d like some information.',
+        questions: [
+          'When do the weekend courses start, and how long do they last?',
+          'I heard that the Business English course is on Sunday. Is that right?',
+          'I\'m only free on Sundays. Could you tell me about the courses on Sunday?'
+        ]
+      },
+      q11: { text: 'Do you agree or disagree with the following statement? "It is better to work for one company for a long time than to change jobs often." Use specific reasons and examples to support your opinion.' }
     }
   ];
 })();
