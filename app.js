@@ -358,7 +358,12 @@
   // ---------- 화면 그리기 ----------
   function show(id) { ['home', 'test', 'review'].forEach(function (x) { $(x).classList.toggle('hidden', x !== id); }); window.scrollTo(0, 0); }
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
-  function stage(nodes) { var s = $('stageInner'); s.innerHTML = ''; nodes.forEach(function (n) { if (n) s.appendChild(n); }); }
+  function stage(nodes) {
+    var s = $('stageInner'); s.innerHTML = ''; nodes.forEach(function (n) { if (n) s.appendChild(n); });
+    // 새 화면은 항상 맨 위부터 보이게 (이전 화면의 스크롤 위치가 남아 표 위쪽이 가려지는 문제 방지)
+    $('stage').scrollTop = 0;
+    if (!$('test').classList.contains('hidden')) window.scrollTo(0, 0);
+  }
   function header(q, sub) { $('qinfo').textContent = q ? 'Question ' + q + ' of 11' : ''; $('subbar').textContent = sub || ''; }
   function setCaption(text) {
     var c = $('caption');
